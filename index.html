@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Juka Gelo: gelo filtrado em cubos nos pacotes de 3 kg e 5 kg. Atendimento em Bela Vista, Cariacica - ES. Peça pelo WhatsApp.">
+  <meta name="theme-color" content="#071c50">
+  <title>Juka Gelo | Feito com água filtrada</title>
+  <style>
+    :root{--navy:#071c50;--blue:#087fc2;--ice:#eaf7ff;--cyan:#53c5f4;--ink:#10294c;--muted:#60738b;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(7,28,80,.97);backdrop-filter:blur(12px);box-shadow:0 5px 22px #06194322}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:800;letter-spacing:.5px}
+    .brand img{width:58px;height:58px;object-fit:contain;background:#fff;border-radius:12px}
+    .brand span{font-size:1.15rem}.brand small{display:block;font-size:.68rem;letter-spacing:1.8px;color:#b9eaff;font-weight:600}
+    nav{display:flex;align-items:center;gap:24px;color:#fff;font-size:.9rem;font-weight:700}
+    nav a{opacity:.9}nav a:hover{color:#75d5ff}
+    .menu-btn{display:none;border:1px solid #ffffff66;color:#fff;background:transparent;border-radius:9px;padding:9px 12px;font-size:1rem}
+    .hero{background:radial-gradient(circle at 80% 20%,#1d85c6 0,#0c4d91 27%,#071c50 68%);color:#fff;overflow:hidden;position:relative}
+    .hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff22;border-radius:50%;right:-100px;top:-120px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
+    .hero-grid{min-height:520px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:36px;padding:70px 0;position:relative;z-index:1}
+    .eyebrow{color:#8ee0ff;text-transform:uppercase;letter-spacing:2.5px;font-weight:800;font-size:.78rem}
+    h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.02;margin:16px 0 22px;letter-spacing:-2px}
+    .hero p{font-size:1.15rem;color:#dceeff;max-width:560px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:999px;font-weight:800;transition:.2s}
+    .btn.primary{background:#55c8f5;color:#06234c}.btn.secondary{border:1px solid #ffffff88;color:#fff}.btn:hover{transform:translateY(-2px)}
+    .hero-logo{display:flex;justify-content:center;align-items:center}
+    .hero-logo img{width:min(100%,390px);max-height:390px;object-fit:contain;background:#fff;border-radius:28px;padding:18px;box-shadow:0 25px 70px #00133366}
+    section{padding:88px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 42px}
+    .kicker{color:var(--blue);text-transform:uppercase;letter-spacing:2px;font-size:.76rem;font-weight:800}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;color:var(--navy);margin:10px 0 14px}
+    .section-head p,.muted{color:var(--muted)}
+    .about{background:var(--ice)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+    .about-card{background:#fff;border-radius:24px;padding:32px;box-shadow:0 15px 45px #0b4b7710}
+    .about-card h3{color:var(--navy);font-size:1.5rem;margin-top:0}
+    .location{background:linear-gradient(135deg,#0a2d69,#087fc2);color:#fff;border-radius:24px;padding:32px}
+    .location h3{color:#fff;margin-top:0}.location p{color:#e2f5ff}
+    .products{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+    .product{border:1px solid #d9eaf5;border-radius:22px;padding:28px;background:#fff;box-shadow:0 12px 35px #0a37630c}
+    .product .weight{font-size:3rem;font-weight:900;color:var(--blue);line-height:1}
+    .product h3{color:var(--navy);font-size:1.35rem;margin:14px 0 6px}
+    .ice-icon{width:74px;height:74px;border-radius:22px;background:linear-gradient(145deg,#dff6ff,#8bd8f7);display:grid;place-items:center;font-size:2.2rem;margin-bottom:22px}
+    .audiences{background:#f5faff}.audience-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .audience{background:#fff;border-radius:18px;padding:24px 18px;text-align:center;border:1px solid #e2eef6}
+    .audience b{display:block;color:var(--navy);margin-top:10px}.audience span{font-size:2rem}
+    .delivery-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+    .delivery-panel{background:var(--navy);color:#fff;border-radius:24px;padding:34px}
+    .delivery-panel h3{font-size:1.7rem;margin-top:0}.delivery-panel p{color:#d8eaff}
+    .contact{background:var(--ice)}
+    .contact-box{background:#fff;border-radius:26px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px;box-shadow:0 15px 45px #0b4b7710}
+    .contact-box h2{margin-top:0}.contact-box p{color:var(--muted)}
+    footer{background:#06183f;color:#d9eaff;padding:30px 0}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+    .footer-inner strong{color:#fff}.footer-inner small{color:#a9c5e4}
+    .whats{position:fixed;right:22px;bottom:22px;z-index:30;background:#20bd69;color:#fff;padding:14px 19px;border-radius:999px;font-weight:800;box-shadow:0 8px 24px #001b3750}
+    @media(max-width:800px){.hero-grid,.about-grid,.delivery-grid{grid-template-columns:1fr}.hero-grid{padding:58px 0}.hero-logo img{width:min(78%,330px)}nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--navy);padding:20px 4%;flex-direction:column;align-items:flex-start;gap:17px}nav.open{display:flex}.menu-btn{display:block}.audience-grid{grid-template-columns:repeat(2,1fr)}.contact-box{display:block;padding:30px}.contact-box .btn{margin-top:12px}}
+    @media(max-width:480px){section{padding:65px 0}.products{grid-template-columns:1fr}.brand img{width:50px;height:50px}.brand span{font-size:1rem}.audience-grid{gap:10px}.audience{padding:18px 10px}.whats{right:12px;bottom:12px;padding:12px 15px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Juka Gelo - início">
+      <img src="logo-juka-gelo.png" alt="Logo Juka Gelo">
+      <span>JUKA GELO<small>FEITO COM ÁGUA FILTRADA</small></span>
+    </a>
+    <button class="menu-btn" aria-label="Abrir menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#inicio">Início</a><a href="#sobre">Quem somos</a><a href="#produtos">Produtos</a>
+      <a href="#atendimento">Atendimento</a><a href="#entregas">Entregas</a><a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Juka Gelo · Cariacica / ES</div>
+        <h1>O gelo certo para refrescar seus momentos.</h1>
+        <p>Gelo filtrado em cubos, em pacotes de 3 kg e 5 kg. Atendimento para clientes, comércios, distribuidoras e eventos.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/5527988776942?text=Ol%C3%A1%2C%20Juka%20Gelo!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Peça pelo WhatsApp</a>
+          <a class="btn secondary" href="#produtos">Conheça os produtos</a>
+        </div>
+      </div>
+      <div class="hero-logo"><img src="logo-juka-gelo.png" alt="Juka Gelo - feito com água filtrada"></div>
+    </div>
+  </section>
+
+  <section class="about" id="sobre">
+    <div class="wrap about-grid">
+      <div>
+        <div class="kicker">Quem somos</div>
+        <h2>Juka Gelo: gelo filtrado para diferentes ocasiões.</h2>
+        <p class="muted">Somos uma empresa de fabricação e venda de gelo filtrado em cubos. Atendemos tanto o consumidor final quanto estabelecimentos comerciais e organizadores de eventos.</p>
+        <p class="muted">Estamos em Bela Vista, Cariacica – Espírito Santo.</p>
+      </div>
+      <div class="about-card">
+        <h3>Nosso compromisso</h3>
+        <p class="muted">Oferecer gelo filtrado em embalagens práticas para atender diferentes necessidades: do dia a dia em casa ao abastecimento de comércios e eventos.</p>
+        <a class="btn primary" href="https://wa.me/5527988776942?text=Ol%C3%A1%2C%20gostaria%20de%20conhecer%20a%20Juka%20Gelo." target="_blank" rel="noopener">Fale com a gente</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="produtos">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Nossos produtos</div><h2>Gelo em cubos</h2><p>Gelo filtrado, disponível em dois tamanhos de pacote.</p></div>
+      <div class="products">
+        <article class="product"><div class="ice-icon">🧊</div><div class="weight">3 kg</div><h3>Pacote de gelo</h3><p class="muted">Uma opção prática para o consumo do dia a dia e pequenas ocasiões.</p></article>
+        <article class="product"><div class="ice-icon">🧊</div><div class="weight">5 kg</div><h3>Pacote de gelo</h3><p class="muted">Mais quantidade para reuniões, estabelecimentos e eventos.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="audiences" id="atendimento">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Para quem atendemos</div><h2>Juka Gelo para sua necessidade</h2><p>Atendimento para diferentes tipos de clientes.</p></div>
+      <div class="audience-grid">
+        <div class="audience"><span>🏠</span><b>Cliente final</b><small class="muted">Para sua casa e seu dia a dia.</small></div>
+        <div class="audience"><span>🏪</span><b>Mercados</b><small class="muted">Fornecimento para comércios.</small></div>
+        <div class="audience"><span>📦</span><b>Distribuidoras</b><small class="muted">Atendimento comercial.</small></div>
+        <div class="audience"><span>🎉</span><b>Eventos</b><small class="muted">Gelo para festas e ocasiões especiais.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="entregas">
+    <div class="wrap delivery-grid">
+      <div><div class="kicker">Entregas</div><h2>Peça e receba em casa</h2><p class="muted">A Juka Gelo também atende pedidos para entrega em domicílio. As entregas são realizadas por meio do Uberfrete. Consulte a disponibilidade e as condições pelo WhatsApp.</p></div>
+      <div class="delivery-panel"><h3>Precisa de gelo?</h3><p>Entre em contato para consultar pedidos, atendimento para eventos e fornecimento para seu estabelecimento.</p><a class="btn primary" href="https://wa.me/5527988776942?text=Ol%C3%A1%2C%20quero%20consultar%20uma%20entrega." target="_blank" rel="noopener">Consultar entrega</a></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contato">
+    <div class="wrap contact-box">
+      <div><div class="kicker">Contato</div><h2>Vamos conversar?</h2><p>Faça seu pedido ou consulte nosso atendimento pelo WhatsApp.<br><strong>Juka Gelo · Bela Vista, Cariacica – ES</strong><br>(27) 98877-6942</p></div>
+      <a class="btn primary" href="https://wa.me/5527988776942?text=Ol%C3%A1%2C%20Juka%20Gelo!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><div><strong>JUKA GELO</strong><br><small>Feito com água filtrada.</small></div><small>Bela Vista · Cariacica – ES</small><small>© <span id="year"></span> Juka Gelo</small></div></footer>
+<a class="whats" href="https://wa.me/5527988776942?text=Ol%C3%A1%2C%20Juka%20Gelo!%20Vim%20pelo%20site." target="_blank" rel="noopener">WhatsApp ↗</a>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
+</script>
+</body>
+</html>
