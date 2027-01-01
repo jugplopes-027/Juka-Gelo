@@ -24,27 +24,6 @@
     nav a{opacity:.9}
     nav a:hover{color:#75d5ff}
     .menu-btn{display:none;border:1px solid #ffffff66;color:#fff;background:transparent;border-radius:9px;padding:9px 12px;font-size:1rem}
-
-    /* BANDEIRAS FIXAS NOS CANTOS SUPERIORES */
-    .bandeiras-topo{
-      position:fixed;
-      top:8px;
-      left:12px;
-      right:12px;
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      z-index:25;
-      pointer-events:none;
-    }
-    .bandeiras-topo img{
-      width:65px;
-      height:46px;
-      object-fit:contain;
-      border-radius:3px;
-      box-shadow:0 2px 8px #0004;
-    }
-
     .hero{background:radial-gradient(circle at 80% 20%,#1d85c6 0,#0c4d91 27%,#071c50 68%);color:#fff;overflow:hidden;position:relative}
     .hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff22;border-radius:50%;right:-100px;top:-120px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
     .hero-grid{min-height:520px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:36px;padding:70px 0;position:relative;z-index:1}
@@ -87,6 +66,15 @@
     .delivery-panel strong{color:#fff}
     .delivery-list{margin:0;padding-left:22px;color:var(--muted)}
     .delivery-list li{margin:5px 0}
+
+    /* LOCALIZAÇÃO E MAPA */
+    .map-section{background:var(--ice)}
+    .map-section .section-head{margin-bottom:32px}
+    .map-container{width:100%;height:520px;border-radius:22px;overflow:hidden;box-shadow:0 15px 45px #0b4b7720;background:#fff}
+    .map-container iframe{width:100%;height:100%;border:0;display:block}
+    .map-link{display:inline-flex;margin-top:20px;color:var(--blue);font-weight:800}
+    .map-link:hover{color:var(--navy)}
+
     .contact{background:var(--ice)}
     .contact-box{background:#fff;border-radius:26px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px;box-shadow:0 15px 45px #0b4b7710}
     .contact-box h2{margin-top:0}
@@ -106,6 +94,7 @@
       .audience-grid{grid-template-columns:repeat(2,1fr)}
       .contact-box{display:block;padding:30px}
       .contact-box .btn{margin-top:12px}
+      .map-container{height:420px}
     }
     @media(max-width:480px){
       section{padding:65px 0}
@@ -115,19 +104,11 @@
       .audience-grid{gap:10px}
       .audience{padding:18px 10px}
       .whats{right:12px;bottom:12px;padding:12px 15px}
-      .bandeiras-topo{left:8px;right:8px;top:6px}
-      .bandeiras-topo img{width:48px;height:34px}
+      .map-container{height:380px;border-radius:15px}
     }
   </style>
 </head>
 <body>
-
-<!-- BANDEIRA DO BRASIL À ESQUERDA E DO ESPÍRITO SANTO À DIREITA -->
-<div class="bandeiras-topo">
-  <img src="https://upload.wikimedia.org/wikipedia/en/0/05/Flag_of_Brazil.svg" alt="Bandeira do Brasil">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bandeira_do_Esp%C3%ADrito_Santo.svg" alt="Bandeira do Espírito Santo">
-</div>
-
 <header>
   <div class="wrap nav">
     <a class="brand" href="#inicio" aria-label="Juka Gelo - início">
@@ -141,6 +122,7 @@
       <a href="#produtos">Produtos</a>
       <a href="#atendimento">Atendimento</a>
       <a href="#entregas">Entregas</a>
+      <a href="#localizacao">Localização</a>
       <a href="#contato">Contato</a>
     </nav>
   </div>
@@ -160,6 +142,7 @@
       <div class="hero-logo"><img src="logo-juka-gelo.png" alt="Juka Gelo - feito com água filtrada"></div>
     </div>
   </section>
+
   <section class="about" id="sobre">
     <div class="wrap about-grid">
       <div>
@@ -178,6 +161,7 @@
       </div>
     </div>
   </section>
+
   <section id="produtos">
     <div class="wrap">
       <div class="section-head">
@@ -201,6 +185,7 @@
       </div>
     </div>
   </section>
+
   <section class="audiences" id="atendimento">
     <div class="wrap">
       <div class="section-head">
@@ -216,6 +201,7 @@
       </div>
     </div>
   </section>
+
   <section id="entregas">
     <div class="wrap">
       <div class="section-head">
@@ -256,6 +242,33 @@
       </div>
     </div>
   </section>
+
+  <!-- NOVA SEÇÃO: LOCALIZAÇÃO -->
+  <section class="map-section" id="localizacao">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Onde encontrar</div>
+        <h2>Encontre a Juka Gelo!</h2>
+        <p>Confira nossa localização no mapa e encontre a melhor forma de chegar até nós.</p>
+      </div>
+
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/d/u/0/embed?mid=17J9e0gDRm2vYl4ABqrQPPr-YTQlEIuc&ehbc=2E312F&noprof=1"
+          title="Mapa de localização da Juka Gelo"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <div style="text-align:center">
+        <a class="map-link" href="https://www.google.com/maps/d/viewer?mid=17J9e0gDRm2vYl4ABqrQPPr-YTQlEIuc" target="_blank" rel="noopener">
+          Abrir mapa em tela cheia ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="contact" id="contato">
     <div class="wrap contact-box">
       <div>
@@ -267,6 +280,7 @@
     </div>
   </section>
 </main>
+
 <footer>
   <div class="wrap footer-inner">
     <div><strong>JUKA GELO</strong><br><small>Feito com água filtrada.</small></div>
@@ -276,6 +290,7 @@
 </footer>
 
 <a class="whats" href="https://wa.me/5527988776942?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Juka%20Gelo%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20produtos%20e%20entregas." target="_blank" rel="noopener">WhatsApp ↗</a>
+
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
   document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
