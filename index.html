@@ -14,6 +14,7 @@
     body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
     a{color:inherit;text-decoration:none}
     .wrap{width:min(1120px,92%);margin:auto}
+
     header{position:sticky;top:0;z-index:20;background:rgba(7,28,80,.97);backdrop-filter:blur(12px);box-shadow:0 5px 22px #06194322}
     .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
     .brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:800;letter-spacing:.5px}
@@ -24,6 +25,27 @@
     nav a{opacity:.9}
     nav a:hover{color:#75d5ff}
     .menu-btn{display:none;border:1px solid #ffffff66;color:#fff;background:transparent;border-radius:9px;padding:9px 12px;font-size:1rem}
+
+    /* BANDEIRAS NOS CANTOS SUPERIORES */
+    .bandeiras-topo{
+      position:fixed;
+      top:8px;
+      left:12px;
+      right:12px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      z-index:25;
+      pointer-events:none;
+    }
+    .bandeiras-topo img{
+      width:48px;
+      height:32px;
+      object-fit:cover;
+      border-radius:3px;
+      box-shadow:0 2px 8px #0004;
+    }
+
     .hero{background:radial-gradient(circle at 80% 20%,#1d85c6 0,#0c4d91 27%,#071c50 68%);color:#fff;overflow:hidden;position:relative}
     .hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff22;border-radius:50%;right:-100px;top:-120px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
     .hero-grid{min-height:520px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:36px;padding:70px 0;position:relative;z-index:1}
@@ -75,6 +97,7 @@
     .footer-inner strong{color:#fff}
     .footer-inner small{color:#a9c5e4}
     .whats{position:fixed;right:22px;bottom:22px;z-index:30;background:#20bd69;color:#fff;padding:14px 19px;border-radius:999px;font-weight:800;box-shadow:0 8px 24px #001b3750}
+
     @media(max-width:800px){
       .hero-grid,.about-grid,.delivery-grid{grid-template-columns:1fr}
       .hero-grid{padding:58px 0}
@@ -94,10 +117,19 @@
       .audience-grid{gap:10px}
       .audience{padding:18px 10px}
       .whats{right:12px;bottom:12px;padding:12px 15px}
+      .bandeiras-topo{left:8px;right:8px;top:6px}
+      .bandeiras-topo img{width:38px;height:26px}
     }
   </style>
 </head>
 <body>
+
+<!-- BANDEIRA DO BRASIL À ESQUERDA E DO ESPÍRITO SANTO À DIREITA -->
+<div class="bandeiras-topo">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Brazil.svg" alt="Bandeira do Brasil">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bandeira_do_Esp%C3%ADrito_Santo.svg" alt="Bandeira do Espírito Santo">
+</div>
+
 <header>
   <div class="wrap nav">
     <a class="brand" href="#inicio" aria-label="Juka Gelo - início">
