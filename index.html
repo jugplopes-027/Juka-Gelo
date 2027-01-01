@@ -14,7 +14,6 @@
     body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
     a{color:inherit;text-decoration:none}
     .wrap{width:min(1120px,92%);margin:auto}
-
     header{position:sticky;top:0;z-index:20;background:rgba(7,28,80,.97);backdrop-filter:blur(12px);box-shadow:0 5px 22px #06194322}
     .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
     .brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:800;letter-spacing:.5px}
@@ -26,7 +25,7 @@
     nav a:hover{color:#75d5ff}
     .menu-btn{display:none;border:1px solid #ffffff66;color:#fff;background:transparent;border-radius:9px;padding:9px 12px;font-size:1rem}
 
-    /* BANDEIRAS NOS CANTOS SUPERIORES */
+    /* BANDEIRAS FIXAS NOS CANTOS SUPERIORES */
     .bandeiras-topo{
       position:fixed;
       top:8px;
@@ -39,9 +38,9 @@
       pointer-events:none;
     }
     .bandeiras-topo img{
-      width:48px;
-      height:32px;
-      object-fit:cover;
+      width:65px;
+      height:46px;
+      object-fit:contain;
       border-radius:3px;
       box-shadow:0 2px 8px #0004;
     }
@@ -97,7 +96,6 @@
     .footer-inner strong{color:#fff}
     .footer-inner small{color:#a9c5e4}
     .whats{position:fixed;right:22px;bottom:22px;z-index:30;background:#20bd69;color:#fff;padding:14px 19px;border-radius:999px;font-weight:800;box-shadow:0 8px 24px #001b3750}
-
     @media(max-width:800px){
       .hero-grid,.about-grid,.delivery-grid{grid-template-columns:1fr}
       .hero-grid{padding:58px 0}
@@ -118,7 +116,7 @@
       .audience{padding:18px 10px}
       .whats{right:12px;bottom:12px;padding:12px 15px}
       .bandeiras-topo{left:8px;right:8px;top:6px}
-      .bandeiras-topo img{width:38px;height:26px}
+      .bandeiras-topo img{width:48px;height:34px}
     }
   </style>
 </head>
@@ -126,7 +124,7 @@
 
 <!-- BANDEIRA DO BRASIL À ESQUERDA E DO ESPÍRITO SANTO À DIREITA -->
 <div class="bandeiras-topo">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Brazil.svg" alt="Bandeira do Brasil">
+  <img src="https://upload.wikimedia.org/wikipedia/en/0/05/Flag_of_Brazil.svg" alt="Bandeira do Brasil">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bandeira_do_Esp%C3%ADrito_Santo.svg" alt="Bandeira do Espírito Santo">
 </div>
 
